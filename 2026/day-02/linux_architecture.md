@@ -7,8 +7,11 @@ Linux consists of ASK architecture.
 ### K- Kernel (Kernel is the layer that interacts with the hardware based on the user's commands that comes through the shell layer)
 
  user space interacts with the kernel using system calls, shells (bash), package managers.
+ 
  kernel is responsible for process management, scheduling, networking.
+ 
  systemd is the system manager that handles parallel service setup, aggressive caching and event based tracking.
+ 
  init is the very first process that starts when the system boots.
 
 
