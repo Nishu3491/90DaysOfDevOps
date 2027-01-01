@@ -16,8 +16,39 @@ Linux consists of ASK architecture.
 
 
 ## How processes are created and managed
+A process is a running program with its own PID.
+A process is created in two steps.
+Step1: the parent creates a copy of its own using fork().
+Step2: the child is the cloned process with its own PID, then the child replaces its copied program with the new one that it needs to run using exec() system call.
+
+#### The processes are managed through kernel. A process goes through several states in its lifetime.
+created - the process is launched.
+ready - the process is waiting for its turn in cpu.
+running - the process is actively being executed.
+waiting/ sleeping - the process is waiting for an input or resource.
+zombie - the process is done, but its parent has not read its exit status, so basically its dead but still occupies an entry in the table.
+stopped - the process is stopped by the user.
+orphan - the process whose parent is dead but its still running.
+terminated - the process that is completely finished.
 
 ## What systemd does and why it matters
+#### systemd is the first process that starts when we boot the system. It is a service manager that manages the services, boots the system, runs parallel services, collects the logs, restarts failed services and limits resources too.
 
 ## Explain process states (running, sleeping, zombie, etc.)
+#### A process goes through several states in its lifetime.
+created - the process is launched.
+ready - the process is waiting for its turn in cpu.
+running - the process is actively being executed.
+waiting/ sleeping - the process is waiting for an input or resource.
+zombie - the process is done, but its parent has not read its exit status, so basically its dead but still occupies an entry in the table.
+stopped - the process is stopped by the user.
+orphan - the process whose parent is dead but its still running.
+terminated - the process that is completely finished.
+
 ## List 5 commands you would use daily
+1. mkdir - to make directory
+2. cp/mv - to copy or move the files
+3. ping - to ping the server
+4. ps aux/top - to check the active processes
+5. ls - to list all files
+
