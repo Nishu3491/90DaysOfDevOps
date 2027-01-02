@@ -15,5 +15,19 @@
 
 1. ls -l - lists all the files
 2. pwd - shows present working directory
-3. 
+3. mkdir - helps create a new directory
+4. cp - copy the contents of source to destination, cp file1 file2; it copies contents of file1 to file2
+5. cd - changes the directory
+6. mv file dir/ - moves file1 content to directory
+7. rm file - deletes the file
+8. rm -r dir/ - removes all the contents of the directory and the folder too.
+9. find /path -name "x.log" - finds a file by the name
+10. du -sh - shows the disk usage of the directory
+    
 ## Networking troubleshooting
+
+1. ping google.com - tests connectivity to a host (checks if the host is reachable)
+2. ip addr - shows the ip address of network interfaces
+3. curl https://example.com - fetches a webpage (checks is the service is responding properly)
+4. dig example.com - DNS lookup (is the domain correct or does the domain resolve correctly)
+5. netstat -tulnup - lists open ports and listening services
